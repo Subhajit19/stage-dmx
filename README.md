@@ -2,6 +2,18 @@
 
 A browser based 3D stage lighting preview for Baul Prog Collective. Built with React, React Three Fiber, Drei, Three.js, React Postprocessing, and Tailwind CSS.
 
+## Working document: QLC+ control plan
+
+The [BPC Stage Lighting Manual, Revision 2](./BPC_Stage_Lighting_Manual_Rev2.pdf) is the working reference for wiring and stage placement. This table defines the planned control ownership. The browser is still a preview; the live patch awaits verified fixture channel data.
+
+| Layer | Responsibility |
+| --- | --- |
+| QLC+ | Own physical fixture definitions, DMX addresses, show scenes, chase and fade timing, master, blackout, and ENTTEC Open DMX USB output. |
+| Stage Lab wrapper | Connect to QLC+, trigger mapped controls, show live status, and render the six-light stage preview. |
+| Hardware | Laptop → ENTTEC Open DMX USB → four floor PARs. Add the two focus lamps to the live patch only after their control method is confirmed. |
+
+
+
 ## Stage lighting manual
 
 The uploaded [BPC Stage Lighting Manual, Revision 2](./BPC_Stage_Lighting_Manual_Rev2.pdf) is included in this repository. It covers the four-PAR wiring path from laptop and QLC+ through the ENTTEC Open DMX USB, stage placement, show-day checks, troubleshooting, and the planned QLC+ workflow.
