@@ -30,7 +30,7 @@ Offsets are relative to each fixture's start address. Published manual copies ag
 | 9 | Auto / sound program selector | Keep in no-effect range for manual RGBWA control; verify range boundaries |
 | 10 | Program speed / adjustment | Not used by baseline static cues |
 
-One manual copy lists CH9 as 0–49 no effect, 50–99 auto 1, 100–149 auto 2, 150–249 auto 3, and 250–255 sound. Another scan uses slightly different boundaries. The precise CH8 steady range is also unconfirmed. Do not use those program ranges as a live profile until checked against the shipped manual and fixture.
+A [reproduced SHEHDS manual](https://manualzz.com/doc/html/81041007/shehds-big-aluminum-alloy-led-par-18x18w-rgbwa-user-manual) lists CH9 as 0–49 no effect, 50–99 auto 1, 100–149 auto 2, 150–249 auto 3, and 250–255 sound. A [second scan](https://www.manualslib.com/manual/3112487/Shehds-Aluminum-Alloy-Led-Flat-Par-18x18w-Lighting.html?page=3) uses slightly different boundaries. The precise CH8 steady range is also unconfirmed. Do not use those program ranges as a live profile until checked against the shipped manual and fixture.
 
 ### Candidate 6-channel mode
 
