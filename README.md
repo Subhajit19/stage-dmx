@@ -6,6 +6,8 @@ A browser based 3D stage lighting preview for Baul Prog Collective. Built with R
 
 The [BPC Stage Lighting Manual, Revision 2](./BPC_Stage_Lighting_Manual_Rev2.pdf) is the working reference for wiring and stage placement. This table defines the planned control ownership. The browser is still a preview; the live patch awaits verified fixture channel data.
 
+The [fixture register and manufacturer intake](./docs/fixture-register.md) records the candidate SHEHDS PAR channel map, proposed four-light patch, and a reusable template for other vendors and focus lamps.
+
 | Layer | Responsibility |
 | --- | --- |
 | QLC+ | Own physical fixture definitions, DMX addresses, show scenes, chase and fade timing, master, blackout, and ENTTEC Open DMX USB output. |
@@ -18,7 +20,7 @@ The [BPC Stage Lighting Manual, Revision 2](./BPC_Stage_Lighting_Manual_Rev2.pdf
 
 The uploaded [BPC Stage Lighting Manual, Revision 2](./BPC_Stage_Lighting_Manual_Rev2.pdf) is included in this repository. It covers the four-PAR wiring path from laptop and QLC+ through the ENTTEC Open DMX USB, stage placement, show-day checks, troubleshooting, and the planned QLC+ workflow.
 
-The manual's 10-channel PAR mode and suggested start addresses are **provisional**. Confirm the manufacturer's DMX channel table before patching or sending live output. The two focus lamps will be specified in the second pass.
+The manual's 10-channel PAR mode and suggested start addresses are **provisional**. Check the [fixture register](./docs/fixture-register.md), the included SHEHDS manual, and the physical fixtures before patching or sending live output. The two focus lamps will be specified in the second pass.
 
 ## Run locally
 
@@ -53,7 +55,7 @@ The four wash previews represent the four planned floor PARs, two per side and a
 
 This baseline has **no DMX output**. QLC+ will own the physical fixture definitions, channel patch, scenes, chases and ENTTEC Open DMX USB output. A later wrapper can mirror QLC+ state and operate its Virtual Console widgets from this dashboard. It must visibly distinguish disconnected preview from live output and should avoid competing Simple Desk overrides when QLC+ scenes own the channels.
 
-Before a live patch, obtain the manufacturer DMX channel table for the four PARs and the exact focus lamp models/modes. The field manual's 10-channel PAR layout (001, 011, 021, 031) is provisional. Do not infer UV, strobe or focus movement capabilities from this preview. For this baseline, the physical hardware wiring and QLC+ configuration stay in `BPC_Stage_Lighting_Manual_Rev2.pdf` as reference, not as verified fixture data.
+The [candidate SHEHDS channel table](./docs/fixture-register.md) records the published 6- and 10-channel modes and proposed starts (001, 011, 021, 031). Confirm the exact fixture and its included manual, then bench-test the channels before a live patch. Add the focus lamp models and control modes to the fixture register when known. Do not infer UV, strobe or focus movement capabilities from this preview. For this baseline, the physical hardware wiring and QLC+ configuration stay in `BPC_Stage_Lighting_Manual_Rev2.pdf` as reference, not as verified fixture data.
 
 The rendered beams and washes are artistic approximations. Verify stage focus, projector spill and fixture output at the venue.
 
